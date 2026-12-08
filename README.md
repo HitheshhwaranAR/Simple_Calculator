@@ -189,7 +189,7 @@ export default App;
 
 
 ## OUTPUT
-![alt text](<Screenshot 2026-12-08 134656.png>)
+(<Screenshot 2026-12-08 134656.png>)
 
 ## RESULT
 The program for developing a simple calculator in React.js is executed successfully.
