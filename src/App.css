@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root{font-family:'DM Sans',sans-serif;color:#f4f6f4;background:#0d1210;font-synthesis:none;text-rendering:optimizeLegibility}
+*{box-sizing:border-box}
+body{margin:0;min-width:320px;min-height:100vh;background:radial-gradient(ellipse at 18% 12%,rgba(39,105,77,.2),transparent 34%),radial-gradient(ellipse at 90% 88%,rgba(35,75,57,.18),transparent 32%),#0d1210}
+button{font:inherit}
+.page{min-height:100vh;display:flex;align-items:center;justify-content:center;gap:26px;padding:38px 20px}
+.calculator,.history{border:1px solid rgba(193,218,199,.12);background:rgba(20,28,24,.94);box-shadow:0 28px 90px rgba(0,0,0,.35);border-radius:25px}
+.calculator{width:min(100%,390px);padding:23px}
+.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:25px}
+.brand{display:flex;align-items:center;gap:11px}
+.brand-icon{width:39px;height:39px;display:grid;place-items:center;border-radius:13px;background:#b9f28b;color:#142017;font-size:25px;font-weight:700}
+.brand h1{font:700 21px 'Space Grotesk',sans-serif;letter-spacing:-1px;margin:0}
+.brand h1 span{color:#b9f28b}
+.brand p{margin:2px 0 0;color:#839188;font-size:10px;letter-spacing:.6px}
+.status{font-size:9px;letter-spacing:1.2px;color:#aab8ad;display:flex;align-items:center;gap:7px}
+.status i{width:6px;height:6px;background:#b9f28b;border-radius:50%;box-shadow:0 0 10px #b9f28b}
+.display{height:132px;border:1px solid rgba(193,218,199,.1);border-radius:17px;background:#101713;padding:17px 19px;display:flex;flex-direction:column;align-items:flex-end;justify-content:flex-end;overflow:hidden;margin-bottom:17px}
+.equation{height:22px;color:#819087;font-size:14px;letter-spacing:1px}
+.result{font:500 clamp(35px,8vw,48px) 'Space Grotesk',sans-serif;letter-spacing:-2px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#f5f8f4}
+.keypad{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.key{height:62px;border:1px solid rgba(193,218,199,.08);border-radius:15px;background:#222d26;color:#f2f5f1;font-size:20px;font-weight:500;cursor:pointer;transition:transform .15s,background .15s,border .15s}
+.key:hover{background:#304036;border-color:rgba(185,242,139,.35);transform:translateY(-2px)}
+.key:active{transform:scale(.96)}
+.key.utility{background:#303c33;color:#c8d4c9;font-size:17px}
+.key.operator{background:#293a2e;color:#b9f28b;font-size:23px}
+.key.equals{background:#b9f28b;color:#142017;font-weight:700;font-size:25px;border-color:#b9f28b}
+.key.equals:hover{background:#ccffa5}
+.key.delete{color:#f1a89c}
+.calculator-footer{display:flex;justify-content:space-between;color:#6e7c72;font-size:10px;margin:17px 2px 0}
+.history{width:min(100%,290px);min-height:440px;padding:24px;display:flex;flex-direction:column}
+.history-heading{display:flex;align-items:center;justify-content:space-between}
+.eyebrow{font-size:9px;letter-spacing:1.7px;color:#9bb18f;margin:0 0 7px}
+.history-heading h2{font:600 19px 'Space Grotesk',sans-serif;margin:0;letter-spacing:-.5px}
+.clear-history{border:0;background:transparent;color:#9ba99e;font-size:11px;cursor:pointer;padding:7px}
+.clear-history:hover{color:#b9f28b}
+.empty-history{flex:1;min-height:245px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.history-symbol{width:47px;height:47px;border:1px solid rgba(185,242,139,.2);border-radius:16px;display:grid;place-items:center;color:#b9f28b;font-size:23px;margin-bottom:13px}
+.empty-history p{margin:0 0 6px;font-size:13px;font-weight:600}
+.empty-history span{font-size:11px;line-height:1.6;color:#77857b;max-width:180px}
+.history-list{margin-top:23px;display:flex;flex-direction:column;gap:0}
+.history-item{padding:14px 0;border-bottom:1px solid rgba(193,218,199,.09);display:flex;flex-direction:column;gap:6px}
+.history-item span{font-size:11px;color:#8b9a8f}
+.history-item strong{font:500 16px 'Space Grotesk',sans-serif;color:#dce8dc}
+.tip{display:flex;gap:11px;padding:14px;border-radius:13px;background:rgba(185,242,139,.07);margin-top:auto}
+.tip>span{color:#b9f28b;font-size:16px}
+.tip p{margin:0;color:#91a095;font-size:10px;line-height:1.65}
+.tip strong{color:#d9e6d8;font-size:11px}
+@media(max-width:720px){.page{flex-direction:column;padding:25px 15px;gap:15px}.calculator{width:min(100%,390px)}.history{width:min(100%,390px);min-height:190px}.empty-history{min-height:130px}.history-list{max-height:180px;overflow:auto}.tip{margin-top:18px}}
+@media(max-width:370px){.calculator{padding:16px}.keypad{gap:7px}.key{height:57px}}
