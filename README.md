@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
@@ -75,3 +76,6 @@ Upload to GitHub Pages for free hosting.
 ## RESULT
 The program for developing a simple calculator in React.js is executed successfully.
 >>>>>>> 1d63d604c6a73061a994d72ff66733f8e636ad21
+=======
+# Simple_Calculator
+>>>>>>> 5a37e8de760c0ab953725c6197314e54dbe3d1c7
